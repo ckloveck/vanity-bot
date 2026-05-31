@@ -32,7 +32,6 @@ client.once("ready", () => {
     status: "online",
   });
 });
-});
 
 client.on("presenceUpdate", async (oldPresence, newPresence) => {
   if (!newPresence?.member) return;
