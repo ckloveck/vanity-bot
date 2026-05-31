@@ -21,6 +21,17 @@ const VANITY_TEXT = ".gg/chiraqshootingrbx";
 
 client.once("ready", () => {
   console.log(`Logged in as ${client.user.tag}`);
+
+  client.user.setPresence({
+    activities: [
+      {
+        name: "Chiraq Shooting",
+        type: ActivityType.Watching,
+      },
+    ],
+    status: "online",
+  });
+});
 });
 
 client.on("presenceUpdate", async (oldPresence, newPresence) => {
